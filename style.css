@@ -1,0 +1,473 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background-color: #f1f0ff; /* Light purple tint from image */
+    font-family: 'Arial', sans-serif;
+    width: 100vw;
+    height: 100vh;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 30px;
+    background: #fff;
+    position: relative;
+}
+
+/* LOGO */
+.logo img {
+    height: 40px;
+    width: auto;
+}
+
+/* LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.business {
+    color: #6c63ff;
+    font-weight: bold;
+}
+
+/* TOGGLE */
+.toggle {
+    font-size: 18px;
+}
+
+/* HAMBURGER */
+.menu-icon {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* HIDE CHECKBOX */
+#menu-toggle {
+    display: none;
+}
+
+/* 📱 MOBILE (<=768px) */
+@media (max-width: 768px) {
+
+    .menu-icon {
+        display: block;
+    }
+
+    .toggle {
+        display: none;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 0;
+
+        display: none;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    /* SHOW MENU */
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+}
+
+/* 📱 TABLET (769px - 1024px) */
+@media (max-width: 1024px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .logo img {
+        height: 35px;
+    }
+}
+
+/* 💻 LARGE SCREENS */
+@media (min-width: 1200px) {
+
+    .navbar {
+        padding: 15px 80px;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+}
+
+
+
+
+
+
+
+#hero-h2{
+    color: #6c63ff;
+}
+
+.custom-box {
+    width: 600px;
+    height: 400px;
+    background: #ffffff;
+    border-radius: 10px;
+border: #000000 2px solid;
+    font-size: 20px;
+    color: #000000;
+    font-weight: bold;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.feature-card {
+    padding: 2rem;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+    border: none;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h3 {
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.feature-card p {
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1.6;
+}
+
+.illustration {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-top: 1.5rem;
+}
+
+/* Background Colors */
+.card-pink { background-color: #ffe4ec; }
+.card-blue { background-color: #e3f2fd; }
+.card-orange { background-color: #fff3e0; }
+.card-purple { background-color: #f3e5f5; }
+.card-yellow { background-color: #fffde7; }
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .col-md-4 {
+        margin-top: 1.5rem;
+    }
+}
+
+
+
+
+
+/* Section ka background color */
+.mission-vision-container {
+    background-color: #ffffff; /* Light purple tint from image */
+    font-family: 'Arial', sans-serif;
+}
+
+/* Card Styling */
+.mv-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    height: 100%;
+    border: black solid 2px;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03); /* Bohat halka shadow */
+}
+
+/* Hover effect (optional) */
+.mv-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Purple titles */
+.mv-title {
+    color: #7c4dff; /* Brand purple color */
+    font-weight: 700;
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+/* Description text */
+.mv-text {
+    color: #333;
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+/* Mobile responsive padding */
+@media (max-width: 768px) {
+    .mv-card {
+        padding: 25px;
+        text-align: center;
+    }
+}
+
+/* Background styling for the section */
+.news-section {
+    background-color: #ffffff; /* Light purple background */
+}
+
+.section-title {
+    font-size: 2.2rem;
+    color: #000;
+}
+
+/* Card Styling */
+.news-card {
+    background-color: #ffffff;
+    border: 2px solid black;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Image styling */
+.news-img {
+    height: 220px;
+    object-fit: cover; /* Image ko crop karke adjust karta hai */
+    width: 100%;
+}
+
+/* Text Styling */
+.news-card-title {
+    color: #6f42c1; /* Theme purple color */
+    font-weight: 700;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.news-card-text {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 1.8rem;
+    }
+} 
+
+
+
+
+
+
+/* Background styling */
+.contact-section {
+    background-color: #ffffff; /* Soft purple theme */
+    min-height: 80vh;
+}
+
+/* Card Styling */
+.contact-card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Soft shadow */
+    border: 2px solid black;
+}
+
+/* Input Fields Styling */
+.custom-input, .custom-textarea {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 1rem 0.75rem;
+}
+
+.custom-input:focus, .custom-textarea:focus {
+    border-color: #6c5ce7;
+    box-shadow: none;
+    background-color: #fafafa;
+}
+
+/* Button Styling */
+.btn-submit {
+    background-color: #6c5ce7; /* Purple button */
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #5a4ad1;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Label Styling for Floating labels */
+.form-floating > label {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+/* Gradient Background */
+.main-footer-h {
+    width: 100%;
+    background-image: linear-gradient(0deg, rgb(167, 59, 255), rgb(89, 8, 221));
+    padding-top: 50px;
+}
+
+/* Remove fixed heights to allow content to grow */
+.li-1, .li-2 {
+    height: auto;
+    padding: 0 !important; /* Bootstrap classes handle padding now */
+}
+
+.footer-logo {
+    max-width: 200px;
+}
+
+.about-text {
+    font-size: 16px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* Social icons spacing */
+.social-icons i {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    color: #6851ff;
+    transform: scale(1.2);
+}
+
+.copy-right {
+    font-size: 16px;
+}
+
+.img-footer-box img {
+    max-height: 150px;
+}
+
+/* Responsive fixes for mobile */
+@media (max-width: 768px) {
+    .main-footer-h {
+        text-align: center;
+    }
+    
+    .li-2 ul li {
+        justify-content: center;
+    }
+
+    .copy-right {
+        font-size: 14px;
+    }
+
+    .h4 {
+        font-size: 1.2rem;
+    }
+}
+
+/* Custom Box Styling */
+.custom-box {
+    width: 100%;
+    max-width: 450px; /* Desktop par size control karne ke liye */
+    min-height: 300px; /* Fixed height ke bajaye min-height behtar hai */
+    background: #ffffff;
+    border-radius: 20px;
+    border: 2px solid #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.custom-box:hover {
+    transform: scale(1.02);
+}
+
+#hero-h2 {
+    color: #6c63ff;
+}
+
+/* Lead text ki behtar readability */
+.lead {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #444;
+}
+
+/* 📱 Responsive Adjustments */
+@media (max-width: 767.98px) {
+    /* Mobile par min-height hata dena behtar hai taake content scrollable ho */
+    section[style*="100vh"] {
+        min-height: auto !important;
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    .custom-box {
+        min-height: 200px;
+        margin-top: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .featurette-heading {
+        font-size: 2.5rem;
+    }
+
+    .lead {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .custom-box {
+        max-width: 350px;
+    }
+}
